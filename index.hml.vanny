@@ -1,0 +1,184 @@
+<html>
+<head>
+<title>Biodata</title>
+<style>
+table{
+border:1px solid blue;
+border-collapse: collapse;
+width: 100%
+}
+table td, table th {
+border:1px solid blue;
+padding: 8px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Biodata murid/<h1>
+<p>Profil ringkas murid untuk keperluan administrasi sekolah</p>
+<h2>Identitas</h2>
+<table border="1" callspading="5">
+<tr>
+<td>Nama lengkap</td>
+<td>saputri indah</td>
+</tr>
+<tr>
+<td>Nama panggilan</td>
+<td>Indah</td>
+</tr>
+<tr>
+<td>NISN</td>
+<td>2699</td>
+</tr>
+<tr>
+<td>Tanggal lahir</td>
+<td>2 November 2009</td>
+</tr>
+<tr>
+<td>jenis kelamin</td>
+<td>Perempuan</td>
+</tr>
+<tr>
+<td>Agama</td>
+<td>Islam</td>
+</tr>
+<tr>
+<td>Golongan Darah</td>
+<td>-</td>
+<td>O</td>
+</tr>
+</table>
+</body>
+</html>
+</body>
+</table>
+<hr>
+<h2>Alamat</h2>
+<table border>
+<address>
+"Jl.ngrakung kulon, RT 00/ RW 00"
+<br>
+"kelurahan tawangmangu, kecamatan girimarto"
+<br>
+"kota wonogiri, jawa tengah 57675"
+<br>
+"indonesia"
+</address>
+<h3>kontak</h3>
+<table>
+<body>
+<tr>
+<td>Telepon</td>
+<a href="tel:+6285998062222">+62 859-9806-2222</a>
+</td>
+</tr>
+<tr>
+<td>email</td>
+<td>
+<a href="mailto:abcdefghijk@gmail.com">abcdefghijkh060@gmail.com</a>
+</td>
+<tr>
+</tbody>
+</table>
+<hr>
+<h2>Orang tua/Wali</h2>
+<table border>
+<tbody>
+<tr>
+<td>Nama ayah</td>
+<td>Joko</td>
+</tr>
+<tr>
+<td>Nama ibu</td>
+<td>Yunita</td>
+</tr>
+<tr>
+<td>Kontak Wali</td>
+<a href="tel:+6289630381111">+62 896-3038-1111</a>
+</td>
+</tr>
+</body>
+</table>
+<hr>
+<h2>Pendidikan</h2>
+<table border>
+<thead>
+<tr>
+<th>Tahun</th>
+<th>Sekolah</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2014-2015</td>
+<td>TK Aulia</td>
+<td>Lulus</td>
+</tr>
+<tr>
+<td>2016-2022</td>
+<td>MIM Tawangharjo</td>
+<td>Kelas 1-6</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>Hobi&Minat</h2>
+<table border>
+<tbody>
+<tr>
+<td>tidur</td>
+</tr>
+<tr>
+<td>berenang</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>Prestasi</h2>
+<table border>
+<tbody>
+<tr>
+<td>1,</td>
+<td>juara 1 lomba agustusan(2025)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>Riwayat Kesehatan</h2>
+<table border>
+<tbody>
+<tr>
+<td>Alergi</td>
+<td>Dingin</td>
+</tr>
+<tr>
+<td>Vaksinasi</td>
+<td>Lengkap sesuai usia</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>Kontak Darurat</h2>
+<table border>
+<tbody>
+<tr>
+<td>Nama</td>
+<td>Yuyun(ibu)</td>
+</tr>
+<tr>
+<td>Telepon</td>
+<td>0896-3038-1111</td>
+</tr>
+<tr>
+<td>Alamat</td>
+<td>Tawangharjo</td>
+</body>
+
+
+
+
+
+
+
